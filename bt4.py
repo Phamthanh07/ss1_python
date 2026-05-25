@@ -1,0 +1,10 @@
+id_patient = input("Nhập mã bệnh nhân :")
+temperature_patient = float(input("Nhập nhiệt độ cơ thể :"))
+heart_rate = int(input("Nhập nhịp tim :"))
+
+print("--- KẾT QUẢ CHUẨN HÓA DỮ LIỆU ---")
+print(f"MÃ BỆNH NHÂN: {id_patient}")
+print(f"NHIỆT ĐỘ CƠ THỂ: {temperature_patient}")
+print(f"Kiểu dữ liệu hệ thống ghi nhân : {type(temperature_patient)}")
+print(f"NHỊP TIM : {heart_rate} nhịp/phút")
+print(f"Kiểu dữ liệu hệ thống ghi nhận : {type(heart_rate)}")

@@ -1,0 +1,18 @@
+import random
+name = input("Nhập tên bệnh nhân ")
+gender = input ("Nhap gioi tinh ")
+dob = input("Nhap nam sinh ")
+phone_number = int(input("Nhap so dien thoai "))
+email = input("Nhap email ")
+trieu_chung = input("Nhap trieu chung ")
+chi_phi = float(input("Nhap chi phi"))
+ma_bn = f"BN{dob}{(random.randint(100, 999))}"  
+print("--- The benh nhan ---")
+print ("Ma BN :",ma_bn)
+print ("ten",name)
+print("Gioi tinh",gender)
+print("Nam sinh",dob)
+print("So dien thoai",phone_number)
+print("Email",email)
+print("Trieu chung",trieu_chung)
+print("Chi phi",chi_phi)
